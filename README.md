@@ -17,6 +17,7 @@ dio-agent-security-mentor/
 ├── README.md
 ├── .gitignore
 ├── agent/
+│   ├── persona.md                    # Persona defensiva do GuardAI (AppSec Mentor)
 │   └── knowledge/
 │       └── security-basics.md        # Base conceitual (CIA, OWASP, MITRE ATT&CK)
 ├── skills/
@@ -28,6 +29,11 @@ dio-agent-security-mentor/
     ├── lab-terminal-audit.png        # Simulação da auditoria no terminal Ubuntu
     └── lab-agent-analysis.png        # Saída estruturada do DIO Agent Mentor
 ```
+
+## 🧩 Tabela de Skills
+| Skill | Caminho | Descrição |
+|---|---|---|
+| `vulnerability-analysis` | [`skills/vulnerability-analysis/SKILL.md`](skills/vulnerability-analysis/SKILL.md) | Análise estruturada de vulnerabilidades com Tríade CIA, Matriz de Risco (CWE, Severidade, Probabilidade, Impacto), MITRE ATT&CK e remediação segura. |
 
 ## 🧪 Evidências de Execução de Laboratório (Simulação)
 Para validar a especialização, simulamos um ambiente de laboratório onde um servidor Ubuntu com uma API vulnerável é auditado e analisado pelo agente mentor.
