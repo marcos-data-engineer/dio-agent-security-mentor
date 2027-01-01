@@ -9,7 +9,7 @@ Diferente de um agente comum que entrega código pronto, esta versão do DIO Age
 3. **Classificar:** Estruturar o risco em **Vulnerabilidade (CWE), Severidade, Probabilidade e Impacto**.
 4. **Educar:** Conectar a falha técnica a conceitos do **MITRE ATT&CK** e propor remediação segura com boas práticas de defesa.
 
-> **Nota sobre o MITRE ATT&CK:** É o acrônimo para *Adversarial Tactics, Techniques, and Common Knowledge* — a base de conhecimento global padrão da indústria para catalogar táticas e técnicas usadas por adversários.
+> **Nota sobre o MITRE ATT&CK:** É o acrônimo para *Adversarial Tactics, Techniques, and Common Knowledge* - a base de conhecimento global padrão da indústria para catalogar táticas e técnicas usadas por adversários.
 
 ## 📂 Estrutura do Repositório
 ```text

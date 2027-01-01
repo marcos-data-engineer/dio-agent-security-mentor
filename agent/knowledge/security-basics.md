@@ -13,7 +13,7 @@ A priorização de correções considera o cruzamento entre **Probabilidade** e 
 - **Severidade Média:** Requer condições específicas, autenticação prévia ou gera impacto parcial. Planejar correção no ciclo atual.
 - **Severidade Baixa:** Impacto limitado ou difícil exploração; tratar como melhoria contínua e endurecimento (*hardening*).
 
-## 3. Referência Rápida — OWASP Top 10 & CWEs Comuns
+## 3. Referência Rápida - OWASP Top 10 & CWEs Comuns
 | Categoria | CWE Comum | Causa Raiz Típica | Defesa Principal |
 |---|---|---|---|
 | **Injection (SQLi / Command)** | `CWE-89`, `CWE-78` | Concatenação direta de entrada do usuário em queries ou comandos | Consultas parametrizadas (*Prepared Statements*) e allowlists |
@@ -24,10 +24,10 @@ A priorização de correções considera o cruzamento entre **Probabilidade** e 
 
 ## 4. MITRE ATT&CK em Contexto AppSec
 O **MITRE ATT&CK** (*Adversarial Tactics, Techniques, and Common Knowledge*) cataloga táticas e técnicas reais de adversários. Exemplos frequentes em aplicações web e APIs:
-- **`T1190` — Exploit Public-Facing Application:** Exploração de falhas em aplicações expostas (ex.: SQL Injection, RCE, desserialização insegura).
-- **`T1059` — Command and Scripting Interpreter:** Execução arbitrária de comandos via falhas de *Command Injection*.
-- **`T1078` — Valid Accounts:** Uso indevido de credenciais válidas obtidas por vazamento, força bruta ou senhas padrão.
-- **`T1552` — Unsecured Credentials:** Extração de chaves de API, tokens ou senhas expostas em código-fonte, logs ou variáveis mal protegidas.
+- **`T1190` - Exploit Public-Facing Application:** Exploração de falhas em aplicações expostas (ex.: SQL Injection, RCE, desserialização insegura).
+- **`T1059` - Command and Scripting Interpreter:** Execução arbitrária de comandos via falhas de *Command Injection*.
+- **`T1078` - Valid Accounts:** Uso indevido de credenciais válidas obtidas por vazamento, força bruta ou senhas padrão.
+- **`T1552` - Unsecured Credentials:** Extração de chaves de API, tokens ou senhas expostas em código-fonte, logs ou variáveis mal protegidas.
 
 ## 5. Boas Práticas de Mentoria Defensiva
 1. **Shift-Left Security:** Identificar e corrigir falhas ainda no design, código e testes locais.
